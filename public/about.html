@@ -1,0 +1,401 @@
+ <!DOCTYPE html>
+ <html lang="en">
+
+ <head>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+     <link href="assets/images/creative.webp" type="image/x-icon" rel="shortcut icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css"  />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="assets/fonts/boxicons/boxicons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/responsive.css" rel="stylesheet">
+<link rel="preload" as="image" href="assets/images/banner_img.webp">     <title>About Creative Solutionss | Digital Marketing Team</title>
+    <meta name="description" content="Learn about Creative Solutionss, a digital marketing team helping businesses grow with SEO, content, paid ads, social media, PR, and web design.">
+    <link rel="canonical" href="https://creativesolutionss.com/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Creative Solutionss | Digital Marketing Team">
+    <meta property="og:description" content="Learn about Creative Solutionss, a digital marketing team helping businesses grow with SEO, content, paid ads, social media, PR, and web design.">
+    <meta property="og:url" content="https://creativesolutionss.com/about.html">
+    <meta property="og:site_name" content="Creative Solutionss">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Creative Solutionss | Digital Marketing Team">
+    <meta name="twitter:description" content="Learn about Creative Solutionss, a digital marketing team helping businesses grow with SEO, content, paid ads, social media, PR, and web design.">
+
+    
+
+ </head>
+
+ 
+ <body>
+
+
+<div id="header"></div>
+
+<script>
+fetch('header.html')
+  .then(response => response.text())
+  .then(data => {
+    const headerMount = document.getElementById('header');
+    headerMount.innerHTML = data;
+
+    /*
+      IMPORTANT:
+      Scripts inside header.html do not auto-run when inserted with innerHTML.
+      This safely re-runs script tags from header.html.
+    */
+    headerMount.querySelectorAll('script').forEach(oldScript => {
+      const newScript = document.createElement('script');
+
+      Array.from(oldScript.attributes).forEach(attr => {
+        newScript.setAttribute(attr.name, attr.value);
+      });
+
+      newScript.textContent = oldScript.textContent;
+      oldScript.parentNode.replaceChild(newScript, oldScript);
+    });
+
+    if (typeof window.hyHeaderStickyFix === 'function') {
+      window.hyHeaderStickyFix();
+    }
+  });
+</script>
+<section class="about_banner">
+    <div class="about_banner_main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-10">
+                    <div class="banner_cont">
+                        <h3>Built Different. Built for You.</h3>
+                        <p>We’re not your typical digital marketing agency. Creative Solutionss is a lean, mean, growth machine built to help businesses win big with no meetings, no fluff, and no gatekeeping. Just straight-up marketing that works.</p>
+                        <a href="javascript:;" class="themebtn" onclick="openPopup()">Get Started Now <span><img src='assets/images/creative.webp' alt=''></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about_banner_img">
+            <img src="assets/images/about/about_aviator.webp" alt="about-banner">
+        </div>
+    </div>
+
+</section>
+
+<section class="experience">
+
+    <div class="exp_slider">
+        <div class="about_banner_slider slider_2 ">
+            <a href="assets/images/about/about_box_img1.webp" data-fancybox="gallery" class="bannser_sl_item width_1">
+                <img src="assets/images/about/about_box_img1.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img2.webp" data-fancybox="gallery" class="bannser_sl_item width_2">
+                <img src="assets/images/about/about_box_img2.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img3.webp" data-fancybox="gallery" class="bannser_sl_item width_3">
+                <img src="assets/images/about/about_box_img3.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img4.webp" data-fancybox="gallery" class="bannser_sl_item width_4">
+                <img src="assets/images/about/about_box_img4.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img1.webp" data-fancybox="gallery" class="bannser_sl_item width_1">
+                <img src="assets/images/about/about_box_img1.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img2.webp" data-fancybox="gallery" class="bannser_sl_item width_2">
+                <img src="assets/images/about/about_box_img2.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img3.webp" data-fancybox="gallery" class="bannser_sl_item width_3">
+                <img src="assets/images/about/about_box_img3.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img4.webp" data-fancybox="gallery" class="bannser_sl_item width_4">
+                <img src="assets/images/about/about_box_img4.webp" alt="">
+            </a>
+        </div>
+
+        <div class="about_banner_slider">
+            <a href="assets/images/about/about_box_img5.webp" data-fancybox="gallery" class="bannser_sl_item width_1">
+                <img src="assets/images/about/about_box_img5.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img6.webp" data-fancybox="gallery" class="bannser_sl_item width_2">
+                <img src="assets/images/about/about_box_img6.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img7.webp" data-fancybox="gallery" class="bannser_sl_item width_3">
+                <img src="assets/images/about/about_box_img7.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img8.webp" data-fancybox="gallery" class="bannser_sl_item width_4">
+                <img src="assets/images/about/about_box_img8.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img5.webp" data-fancybox="gallery" class="bannser_sl_item width_1">
+                <img src="assets/images/about/about_box_img5.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img6.webp" data-fancybox="gallery" class="bannser_sl_item width_2">
+                <img src="assets/images/about/about_box_img6.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img7.webp" data-fancybox="gallery" class="bannser_sl_item width_3">
+                <img src="assets/images/about/about_box_img7.webp" alt="">
+            </a>
+            <a href="assets/images/about/about_box_img8.webp" data-fancybox="gallery" class="bannser_sl_item width_4">
+                <img src="assets/images/about/about_box_img8.webp" alt="">
+            </a>
+        </div>
+    </div>
+    <div class="container">
+        <p class="expr_title">We're a tight-knit crew of marketers, strategists, designers, and creators who actually get the internet and your brand. No middlemen. No outsourcing mess. Just real people who know how to build scroll-stopping content, launch campaigns that convert, and keep your brand looking sharp across every platform.</p>
+        <p class="expr_title mt-2">We move fast, work smart, and treat every client like they’re our only one. Because at Creative Solutionss, it’s not just about deliverables it’s about making you feel seen, supported, and set up to scale.</p>
+        <div class="expr_main">
+            <div class="expr_item">
+                <h3 data-target="1200" data-suffix="+">0</h3>
+                <p>brands scaled</p>
+            </div>
+            <div class="expr_item">
+                <h3 data-target="5" data-suffix="+">0</h3>
+                <p>Industry Awards</p>
+            </div>
+            <div class="expr_item">
+                <h3 data-target="300" data-suffix="+">0</h3>
+                <p> Campaigns Launched</p>
+            </div>
+            <div class="expr_item">
+                <h3 data-target="15" data-suffix="+">0</h3>
+                <p>Media Features</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about_sub_section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <div class="ab_sub_img">
+                    <img src='assets/images/about/about_img3.webp' alt=''>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="ab_sub_cont alt">
+                    <h4>Our Mojo</h4>
+                    <h3>Marketing. On Subscription.</h3>
+                    <p>Creative Solutionss isn’t another agency. It’s a revolution.</p>
+                    <p>We’re redefining what modern marketing looks like with on-demand, expert-led campaigns designed for startups, SMEs, and scale-ups who want results not retainers. </p>
+                    <p>No endless calls. No fluff. Just plug in, pick your plan, and grow on repeat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="seo_section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5">
+                <div class="seo_cont">
+                    <h3>What We Stand For</h3>
+                    <p>At Creative Solutionss, we’re progressive by design. We believe in doing things differently faster, smarter, and with way less red tape. We're all about clarity, creative freedom, and real impact. No cookie-cutter strategies, no outdated playbooks. We’re here for the brands that want to move fast, show up boldly, and actually connect with their audience. Every decision we make is driven by purpose, transparency, and the belief that great marketing shouldn’t be reserved for the big guys.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="seo_img">
+        <img src='assets/images/about/about_seo.webp' alt=''>
+    </div>
+</section>
+
+<section class="about_section_2">
+    <div class="container">
+        <div class="row justify-content-end">
+            <div class="col-md-6">
+                <div class="seo_cont">
+                    <h3 class="mb-1">We’re Here for the Doers.</h3>
+                    <h3 class="mb-1">The Builders.</h3>
+                    <h3>The Unstoppables.</h3>
+                    <p>We built Creative Solutionss for those who don’t have time for discovery calls or proposal decks.
+                        Our mission is simple: make powerful, scalable marketing accessible - as easy as subscribing to your favorite app.</p>
+                    <p>Welcome to Growth-as-a-Service.</p>
+                    <p>Plug. Play. Grow.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="about_sub_img">
+        <img src='assets/images/about/sub_img.webp' alt=''>
+    </div>
+</section>
+
+<section class="video_section">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="section_title text-center mb-5">
+                    <h3>Our Story</h3>
+                    <p>Who we are, what we do, and how we do it.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video">
+            <img src="assets/images/video_thumbnail.webp" alt="">
+            <a href="assets/images/Creative Solutionss-video.mp4" class="video_btn" data-fancybox="Video">
+                <span><i class='bx bxl-youtube'></i></span>
+            </a>
+        </div>
+
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="video_card color_yellow">
+                    <div class="v_card_icon">
+                        <img src='assets/images/creative.webp' alt=''>
+                    </div>
+                    <h3>Ready to take the next step?</h3>
+                    <p>Get started now with our experts to discuss your queries or to get a personalised marketing plan.</p>
+                    <a href="tel:+18322976565" class="themebtn">call us now</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="video_card color_blue">
+                    <div class="v_card_icon">
+                        <img src='assets/images/creative.webp' alt=''>
+                    </div>
+                    <h3>Get Started Now</h3>
+                    <p>Book a 20-min call with someone from our team and get any of your questions answered. </p>
+                    <a href="javascript:;" onclick="openPopup()" class="themebtn"> book a call</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="history">
+    <div class="container">
+        <div class="row justify-content-end">
+            <div class="col-md-7">
+                <div class="history_cont">
+                    <h3>our history</h3>
+                    <ul>
+                        <li>2019</li>
+                        <li>2020</li>
+                        <li>2023</li>
+                        <li>2025</li>
+                    </ul>
+                    <p>Creative Solutionss began in 2019 as a small agency focused on helping businesses grow through simple, effective marketing. As our work gained traction, larger clients came in, but it was the connection with small businesses that shaped who we are. They told us, “You guys just get it,” and we leaned into that. We removed the calls, the delays, and the typical agency fluff to build a faster, easier way to get marketing done. 2025 and now Creative Solutionss is a plug-and-play marketing platform where businesses can pick a package and get started instantly, no calls, no hassle, just results.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="history_img">
+        <img src='assets/images/about/history_img.webp' alt=''>
+    </div>
+</section>
+
+<section class="believe_section">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-md-9">
+                <div class="section_title text-center mb-5">
+                    <h6>What We Believe </h6>
+                    <h3>We Believe Marketing Should Be As Easy As Clicking 'Buy Now'</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="believe_item">
+                    <div class="believe_img">
+                        <img src='assets/images/about/believe_img1.webp' alt=''>
+                    </div>
+                    <div class="believe_cont">
+                        <h4>Our Mission</h4>
+                        <p>To simplify marketing for businesses by offering ready-to-go packages that deliver results, no calls, no waiting.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="believe_item">
+                    <div class="believe_img">
+                        <img src='assets/images/about/believe_img2.webp' alt=''>
+                    </div>
+                    <div class="believe_cont">
+                        <h4>Our Vision</h4>
+                        <p>A future where every business can and grow their brand online without needing a marketing degree.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="believe_item">
+                    <div class="believe_img">
+                        <img src='assets/images/about/believe_img3.webp' alt=''>
+                    </div>
+                    <div class="believe_cont">
+                        <h4>What We Stand For</h4>
+                        <p>Speed. Clarity. Affordability. We cut the fluff so you can get real marketing done fast. With transparent pricing that gives results</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats-section" id="statsSection">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-11">
+                <div class="stats-wrapper">
+                    <div class="stat-box">
+                        <h2 class="counter">24.86M</h2>
+                        <p>LEADS DRIVEN FOR CLIENTS</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 class="counter">10M</h2>
+                        <p>REVENUE DRIVEN FOR CLIENTS</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 class="counter">3.2M</h2>
+                        <p>HOURS OF EXPERTISE</p>
+                    </div>
+
+                    <div class="stat-box">
+                        <h2 class="counter">400+</h2>
+                        <p>EXPERTS ON STAFF</p>
+                    </div>
+                </div>
+
+                <form class="signup-form" action="email" method="get">
+                    <input type="text" name="name" placeholder="Name*" required="">
+                    <input type="email" name="email" placeholder="Email*" required="" class="input_border">
+                    <input type="text" name="phone" placeholder="Contact Number*" required="">
+                    <button type="submit" class="themebtn gradient-btn">Sign up now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer"></div>
+
+<script>
+fetch('/footer.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('footer').innerHTML = data;
+
+    if (typeof window.initFooterFeatures === 'function') {
+      window.initFooterFeatures();
+    }
+  });
+</script>
+
+<script src="/assets/js/jquery.js"></script>
+<script src="/assets/js/bootstrap.bundle.min.js" defer></script>
+<script src="/assets/js/wow.min.js" defer></script>
+<script src="/assets/js/slick.js" defer></script>
+<script src="/assets/js/fancybox.min.js" defer></script>
+<script src="/assets/js/app.js?v=1.3" defer></script>
+<script src="/assets/js/footer-init.js" defer></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</body>
+</html>
+
